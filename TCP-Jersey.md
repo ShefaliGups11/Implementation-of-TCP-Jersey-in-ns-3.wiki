@@ -1,5 +1,7 @@
 ## **Pseudocode of the ABE(available bandwidth Estimation) algorithm.**
 
+
+
 **Initialization:**
 
    ABE=0
@@ -27,6 +29,8 @@
 (9) **return ABE**
 
 (11) **}**
+***
+
 
 ## **Pseudocode of TCP-Jersey’s sender receiving procedure**
 
@@ -70,11 +74,15 @@
 
 (20) }
 
+***
 
-TCP-Jersey adopts SS, CA, and fast recovery from Reno but replaces Reno’s fast retransmit with explicit retransmit and inroduces the rate control procedure. The only difference between Reno’s fast retransmit procedure and Jersey’s explicit retransmit procedure is that unlike Reno’s retransmit procedure that halves the current congestion window before starting the retransmission, explicit retransmit keeps the current congestion window(cwnd). It leaves the adjustment of the congestion window to the rate control procedure. The operation of the rate control procedure is
+
+TCP-Jersey adopts SS, CA, and fast recovery from Reno but replaces Reno’s fast retransmit with explicit retransmit and introduces the rate control procedure. The only difference between Reno’s fast retransmit procedure and Jersey’s explicit retransmit procedure is that unlike Reno’s retransmit procedure that halves the current congestion window before starting the retransmission, explicit retransmit keeps the current congestion window(cwnd). It leaves the adjustment of the congestion window to the rate control procedure. The operation of the rate control procedure is
 to ssthresh to ownd,the optimum congestion window size computed using below equation and and sets the ssthresh to be the same as ownd if the connection is in the CA phase.
 
-                                     ** ownd=ABE*RTT/seg_size ** 
+                                 ownd = RTT * ABE / seg_size
+***
+
 
 ### **Congestion Warning(CW)**
 The router shall mark all the packets when the average queue length exceeds a threshold (thresh).
