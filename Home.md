@@ -1,4 +1,4 @@
-# This is a wiki for assignment #FP7 in CS821
+# This is a wiki for assignment #2 in CS821
 ## Weekly Progress
 ## Week 1 (March 11 - 18,2018)
 * Read about TCP Jersey and prepared the pseudocode for it.
