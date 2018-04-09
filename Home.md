@@ -1,5 +1,6 @@
 # This is a wiki for assignment #2 in CS821
 ## Weekly Progress
+
 ## Week 1 (March 11 - 18,2018)
 * Read about TCP Jersey and prepared the pseudocode for it.
 * Completed setting up the github repository and uploaded ns-3-dev source code to the repository.
@@ -8,4 +9,15 @@
 ## Week 2 (March 19 - 25,2018)
 * Read about ECN implementation in ns3.
 * Added module for ABE and ssthreshold in TCP-Jersey.
+
+## Week 3 (March 26 - 1 April 2018)
+* Read about evaluation of TCP Jersey (Goodput Performance,Fairness of TCP-Jersey,Friendliness of TCP-Jersey)
+* Added rate control module.
+
+## Week 4 ( April 2 - 8,2018)
+* studying how to set error rate(number of packet drop per unit time) in wireless topology.
+
+ 
+
+
 
