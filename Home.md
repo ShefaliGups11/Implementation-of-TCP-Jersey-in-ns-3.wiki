@@ -15,7 +15,11 @@
 * Added rate control module.
 
 ## Week 4 ( April 2 - 8,2018)
-* studying how to set error rate(number of packet drop per unit time) in wireless topology.
+* Studying how to set error rate(number of packet drop per unit time) in wireless topology.
+
+## Week 5 ( April 9 - Till Date)
+*  Added PointToPointHybridDumbbellHelper module under module Point-to-point-layout
+*  Added Jersey-fairness example under /examples/tcp for comparing fairness of various well known TCP's.
 
  
 
